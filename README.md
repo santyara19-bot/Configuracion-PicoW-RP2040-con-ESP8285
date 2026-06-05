@@ -4,52 +4,86 @@ Guía paso a paso para habilitar la conectividad WiFi en placas RP2040 con ESP82
 
 ## Descripción
 
-Esta guía está diseñada para usuarios principiantes en RP2040 y ESP8285, especialmente para quienes enfrentan por primera vez el proceso de configuración de placas con WiFi integrado y desean habilitar la comunicación inalámbrica de manera práctica y sencilla.
+Muchas placas RP2040 con ESP8285 integrado no incluyen un firmware funcional que permita utilizar el módulo WiFi desde MicroPython. Esta guía muestra el procedimiento completo para configurar correctamente ambos dispositivos, establecer la comunicación UART y habilitar la conectividad inalámbrica.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f50474b1-be8d-445f-8bb2-fb42ab0e1f97" 
+       alt="RP2040PicoW"
+       width="341">
+</p>
+El proceso fue validado sobre una placa RP2040 Pico W con ESP8285 integrado utilizando MicroPython, PlatformIO, ESP_ATMod y comandos AT.
 
-El procedimiento incluye:
+## Objetivos
 
-* Identificación de la placa.
-* Conversión temporal del RP2040 a adaptador USB-Serie.
-* Instalación del firmware ESP_ATMod en el ESP8285.
-* Instalación de MicroPython en el RP2040.
-* Configuración de UART.
-* Pruebas con comandos AT.
-* Escaneo y conexión a redes WiFi.
-* Verificación de acceso a Internet.
+- Configurar el RP2040 para trabajar con MicroPython.
+- Instalar ESP_ATMod en el ESP8285.
+- Establecer comunicación UART entre ambos dispositivos.
+- Escanear redes WiFi disponibles.
+- Conectarse a una red inalámbrica.
+- Obtener dirección IP automáticamente.
+- Verificar acceso a Internet mediante TCP.
 
-## Características
+## Contenido de la guía
 
-* RP2040 funcionando con MicroPython.
-* ESP8285 funcionando con ESP_ATMod.
-* Comunicación UART operativa.
-* Escaneo de redes WiFi.
-* Conexión a red inalámbrica.
-* Obtención automática de dirección IP.
-* Acceso a Internet.
-* Comunicación TCP.
+1. Identificación de la placa.
+2. Preparación del entorno de trabajo.
+3. Conversión temporal del RP2040 en adaptador USB-Serie.
+4. Instalación del firmware ESP_ATMod.
+5. Compilación del firmware mediante PlatformIO.
+6. Grabación del ESP8285.
+7. Instalación de MicroPython.
+8. Configuración de UART.
+9. Pruebas con comandos AT.
+10. Escaneo de redes WiFi.
+11. Conexión a Internet.
+12. Verificación de comunicación TCP.
+
+## Resultado final
+
+Al finalizar el procedimiento se obtiene:
+
+- RP2040 funcionando con MicroPython.
+- ESP8285 funcionando con ESP_ATMod.
+- Comunicación UART operativa.
+- Escaneo de redes WiFi.
+- Conexión a red inalámbrica.
+- Obtención automática de dirección IP.
+- Acceso a Internet.
+- Comunicación TCP.
+
+## Posibles aplicaciones
+
+- Envío de datos a plataformas IoT.
+- Comunicación con servidores web.
+- Integración con Node-RED.
+- Comunicación MQTT.
+- APIs REST.
+- Automatización y monitoreo remoto.
+- Sistemas de adquisición de datos.
 
 ## Software utilizado
 
-* Thonny IDE
-* Visual Studio Code
-* PlatformIO
-* Python
-* esptool
+- Thonny IDE
+- Visual Studio Code
+- PlatformIO
+- Python
+- esptool
 
 ## Hardware utilizado
 
-* Placa RP2040 con ESP8285 integrado
-* Cable USB-C de datos
-* Computador con Windows
+- RP2040 con ESP8285 integrado
+- Cable USB-C de datos
+- Computador con Windows
 
 ## Créditos
 
-Esta información no es propia en su totalidad. La guía corresponde a una adaptación práctica basada principalmente en el trabajo realizado por Jiri Bilek y los repositorios:
+Parte de la información presentada en esta guía corresponde a una adaptación práctica basada en el trabajo realizado por Jiri Bilek.
 
-* https://github.com/JiriBilek/RP2040_PicoW_ESP8285_Library
-* https://github.com/JiriBilek/ESP_ATMod
+Repositorios originales:
 
-Todo el crédito por el desarrollo original del firmware, la documentación técnica y las herramientas utilizadas corresponde a sus respectivos autores.
+- https://github.com/JiriBilek/RP2040_PicoW_ESP8285_Library
+- https://github.com/JiriBilek/ESP_ATMod
+
+Se reconoce y agradece el trabajo del autor, cuyos proyectos sirvieron como base para la elaboración y validación de esta guía.
 
 ## Licencia
 
